@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Packed extension
+*.crx
+*.pem
+*.zip
+
+# Node (if ever added)
+node_modules/
+package-lock.json
+
+# Gemini / AI agent
+.gemini/
